@@ -14,7 +14,7 @@ Cornell IEEE Maintenance Team:
 
 **Note:** The scraper is actively being tuned to be better at finding ECE jobs. It will improve with due time!
 
-![Total Listings](https://img.shields.io/badge/Total%20Listings-6566-blue?style=flat)
+![Total Listings](https://img.shields.io/badge/Total%20Listings-6619-blue?style=flat)
 [![IEEE at Cornell](https://img.shields.io/badge/IEEE%20at%20Cornell-98cbf6?style=flat&logo=ieee&logoColor=black&link)](https://sites.coecis.cornell.edu/ieee/)
 
 
@@ -34,6 +34,19 @@ Cornell IEEE Maintenance Team:
 
 | Company | Role | Location | Application Link | Date Posted |
 |---------|------|----------|------------------|-------------|
+| [Samsung Semiconductor](https://www.google.com/search?q=Samsung+Semiconductor) | Intern, AI Systems Performance Engineer | San Jose, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4489829712) | Dec 05 2026 |
+| [ASML](https://www.google.com/search?q=ASML) | Internship - Data Scientist | Wilton Center, CT | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4490558404) | Dec 04 2026 |
+| [ASML](https://www.google.com/search?q=ASML) | Internship: AI & Computational Science– Virtual Source | San Diego, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4498512616) | Dec 04 2026 |
+| [AstraZeneca](http://www.astrazeneca.com) | Undergraduate Summer Internships in Coppell, TX | Coppell, TX | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=62cf463432a021bb) | Dec 04 2026 |
+| [HII](https://hii.com/careers/) | Technical Intern - Field Service | Pocasset, MA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=a972d8e0bff8aa10) | Dec 04 2026 |
+| [HII](https://hii.com/careers/) | Technical Intern -31364 | Pocasset, MA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=435e07863de2bcf3) | Dec 04 2026 |
+| [Meta](https://www.metacareers.com/) | AI Research Scientist Intern, Neural Interfaces(PhD) | New York, NY | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4479488451) | Dec 04 2026 |
+| [Rivian and Volkswagen Group Technologies](https://www.google.com/search?q=Rivian+and+Volkswagen+Group+Technologies) | Mechanical Lab Engineering Intern (May/June - December 2027) | Palo Alto, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=5b010e0dbcf1f018) | Dec 04 2026 |
+| [Siemens](https://www.siemens.com/global/en/company/jobs.html) | System Simulation and AI-driven Design Engineer - Internship | Princeton, NJ | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=4ca245473e82a8dc) | Dec 04 2026 |
+| [ByteDance](https://www.google.com/search?q=ByteDance) | Research Intern (AI Compute Inference Infra) - 2027 Start (PhD) | San Jose, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=84172ab429effea0) | Dec 03 2026 |
+| [CARIAD](https://www.indeed.com/cmp/Cariad) | Contract - Intern Engineer I, VLA Triage & Infrastructure Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away | Mountain View, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=f83f43d5e202fb16) | Dec 03 2026 |
+| [Los Alamos National Laboratory](https://www.google.com/search?q=Los+Alamos+National+Laboratory) | Computational Intelligence & Modeling Graduate Student Intern | Los Alamos, NM | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=f71c272de4e5a6c6) | Dec 03 2026 |
+| [Life Time](https://www.google.com/search?q=Life+Time) | AI Software Engineer - Internship | Chanhassen, MN | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=a487863ba777aca8) | Dec 02 2026 |
 | [GE Vernova](https://www.google.com/search?q=GE+Vernova) | GE Vernova - AGI - Grid Foundational Models Intern - Summer 2027 | Bellevue, WA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4489802630) | Dec 05 2026 |
 | [General Motors](https://www.google.com/search?q=General+Motors) | 2027 Summer Intern - AI Acceleration Engineering | Warren, MI | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4498562968) | Dec 05 2026 |
 | [Marvell Technology](https://www.marvell.com/careers.html) | Ph.D. Intern - AI/ML & Design Automation | Boise, ID | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4463931042) | Dec 05 2026 |
@@ -1493,6 +1506,7 @@ Cornell IEEE Maintenance Team:
 
 | Company | Role | Location | Application Link | Date Posted |
 |---------|------|----------|------------------|-------------|
+| [CHIRP Robotics Corporation](https://www.google.com/search?q=CHIRP+Robotics+Corporation) | Hardware Intern – Electrical / Embedded Systems | Torrance, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4498923193) | Dec 06 2026 |
 | [DZYNE Technologies](https://www.linkedin.com/company/dzyne-technologies) | Intern, Electrical Engineering | Irvine, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4497715357) | Dec 05 2026 |
 | [MechSpire](https://www.linkedin.com/company/mechspire-us) | Electronic Engineer Intern | El Segundo, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4496157903) | Dec 05 2026 |
 | [Tactile Medical](https://www.google.com/search?q=Tactile+Medical) | Digital Firmware Engineer Intern | Minneapolis, MN | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4496155449) | Dec 05 2026 |
@@ -2547,6 +2561,12 @@ Cornell IEEE Maintenance Team:
 
 | Company | Role | Location | Application Link | Date Posted |
 |---------|------|----------|------------------|-------------|
+| [HP IQ](https://www.hp.com/us-en/jobs.html) | Electrical Engineering Intern, Hardware (Summer 2027) | San Francisco, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4484022197) | Dec 05 2026 |
+| [Samsung Semiconductor](https://www.google.com/search?q=Samsung+Semiconductor) | Intern, Compiler Engineer | San Jose, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4489564639) | Dec 04 2026 |
+| [Skyworks Solutions](https://www.skyworksinc.com/en/Careers) | Test Engineering Summer Intern (May-Aug '27) | Hillsboro, OR | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=ee9ed8ae61295d26) | Dec 04 2026 |
+| [](https://github.com/IEEEAtCornell/2026-ECE-Internships) | Undergraduate (Year-Round) Intern - Chiral Hybrid Semiconductors | Golden, CO | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=852843024d4529b7) | Dec 03 2026 |
+| [GlobalFoundries](https://www.google.com/search?q=GlobalFoundries) | Contamination Free Manufacturing (CFM) Intern (Summer 2027) | Essex Junction, VT | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4492845512) | Dec 03 2026 |
+| [Hyundai America Technical Center, Inc. (HATCI)](https://www.google.com/search?q=Hyundai+America+Technical+Center,+Inc.+(HATCI)) | UX Prototype Intern (Internship - Summer 2027) | Irvine, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4495715656) | Dec 03 2026 |
 | [Applied Materials](https://www.google.com/search?q=Applied+Materials) | 2027 Summer - Quantum Technology Engineer Intern | Santa Clara, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4496124897) | Dec 05 2026 |
 | [Marvell Technology](https://www.marvell.com/careers.html) | Ph.D. Intern - Advanced Packaging & Physical Integration | Irvine, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4463911972) | Dec 05 2026 |
 | [Skyworks Solutions, Inc.](https://www.skyworksinc.com/en/Careers) | Test Engineering Summer Intern (May-Aug '27) | Beaverton, OR | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4498868214) | Dec 05 2026 |
@@ -3534,6 +3554,8 @@ Torrance, California, United States | Torrance, CA | [![Apply](https://img.shiel
 
 | Company | Role | Location | Application Link | Date Posted |
 |---------|------|----------|------------------|-------------|
+| [Simplehuman](https://www.linkedin.com/company/simplehuman) | R&D Engineering Intern | Torrance, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4497364795) | Dec 04 2026 |
+| [Cantor Fitzgerald](https://www.linkedin.com/company/cantor-fitzgerald) | FMX – 2027 Summer Internship | New York, NY | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4497359281) | Dec 03 2026 |
 | [Hewlett Packard Enterprise](https://www.google.com/search?q=Hewlett+Packard+Enterprise) | HPE Labs Research Associate Intern | Milpitas, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4498285808) | Dec 05 2026 |
 | [Teza Technologies](https://www.linkedin.com/company/teza-technologies) | Teza 2027 "Quantitative Research" Internship | Austin, TX | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4498589512) | Dec 05 2026 |
 | [KLA](https://www.kla.com/careers) | Internship: Uncertainty Quantification and Risk Analysis for CFD Models | Ann Arbor, MI | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4495766903) | Dec 04 2026 |
@@ -3870,6 +3892,37 @@ Torrance, California, United States | Torrance, CA | [![Apply](https://img.shiel
 
 | Company | Role | Location | Application Link | Date Posted |
 |---------|------|----------|------------------|-------------|
+| [Intel Corporation](https://www.google.com/search?q=Intel+Corporation) | GPU Compiler Engineering Intern | Hillsboro, OR | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=6e85f43afbc22048) | Dec 06 2026 |
+| [MongoDB](https://www.google.com/search?q=MongoDB) | 2027 - Software Engineering Intern, AMER | San Francisco, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4483138167) | Dec 06 2026 |
+| [DEGENKOLB ENGINEERS](https://www.google.com/search?q=DEGENKOLB+ENGINEERS) | Entry-Level Structural Engineer | Intern | San Diego, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=657abe6d5980585c) | Dec 05 2026 |
+| [Digital Control Inc](http://www.digitrak.com) | Manufacturing Engineering Intern | Kent, WA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=d08c69fdd0b55eb7) | Dec 05 2026 |
+| [Lam Research](https://www.google.com/search?q=Lam+Research) | 2027 Summer - Computational Software Engineering Intern - PhD | Waltham, MA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=adad4d5c04ac4b31) | Dec 05 2026 |
+| [AECOM](http://www.aecom.com) | Construction Intern - AECOM Hunt | Los Angeles, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=0304a8a6dcc01b19) | Dec 04 2026 |
+| [Americo Services Inc](https://www.indeed.com/cmp/Americo-Services-Inc) | Cybersecurity Intern | Kansas City, MO | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=b9694466b31592e9) | Dec 04 2026 |
+| [Archer](https://www.google.com/search?q=Archer) | Software Engineer Intern - 2027 Summer | Atlanta, GA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4497506139) | Dec 04 2026 |
+| [Epsilon](https://www.google.com/search?q=Epsilon) | Software Engineering Internship - Summer 2027 | Irving, TX | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4463574139) | Dec 04 2026 |
+| [ProArch](https://www.indeed.com/cmp/Proarch) | Cybersecurity Intern - Security Consulting | Rochester, NY | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=be5d545277f02bef) | Dec 04 2026 |
+| [Skydio](https://www.google.com/search?q=Skydio) | Frontend Software Engineer Intern | San Mateo, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4482797779) | Dec 04 2026 |
+| [SRI](https://www.google.com/search?q=SRI) | Drexel University Co-op: Software Engineering/Full stack development | Princeton, NJ | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4490152606) | Dec 04 2026 |
+| [Trek Bicycle](https://www.google.com/search?q=Trek+Bicycle) | IT Security Intern | Waterloo, WI | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=36d8c7e688b97c28) | Dec 04 2026 |
+| [University Corporation for Atmospheric Research](https://www.google.com/search?q=University+Corporation+for+Atmospheric+Research) | 2027 NSF Unidata Student Intern | Boulder, CO | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=1be1a268a306e03d) | Dec 04 2026 |
+| [Ziegler CAT](https://www.zieglercat.com/careers) | Engineering Intern - OEM | Des Moines, IA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=6d324b1366a9ebf0) | Dec 04 2026 |
+| [Areté](https://www.google.com/search?q=Areté) | Science & Software Development Intern | Falls Church, VA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=9800b442833ca726) | Dec 03 2026 |
+| [Arkansas Blue Cross Blue Shield](http://www.arkansasbluecross.com) | Data Engineer Intern | Little Rock, AR | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=02fd81e93739a179) | Dec 03 2026 |
+| [Cell Signaling Technology, Inc](https://www.cellsignal.com) | Automation Internship | Danvers, MA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=9510034b16a8af36) | Dec 03 2026 |
+| [Dolomite Group](https://www.indeed.com/cmp/Dolomite-Group) | Engineer Intern | Rochester, NY | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=fdfe2f6011a8d4e2) | Dec 03 2026 |
+| [icapital](http://www.icapital.ae) | Pre-Investments Technology - Summer 2027 Intern | New York, NY | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=832cf0a66bba86d9) | Dec 03 2026 |
+| [Jabil](https://www.google.com/search?q=Jabil) | Plastics Engineering Intern | Clinton, MA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=1b23fc2d0e4f6477) | Dec 03 2026 |
+| [Jabil](https://www.google.com/search?q=Jabil) | Software Engineer Intern (Power Electronics) | Saint Petersburg, FL | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=5c7a4e56434121a4) | Dec 03 2026 |
+| [Leidos](https://www.leidos.com/careers) | Gas Utilities Intern | Chicago, IL | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=e03b45fa7b6a0907) | Dec 03 2026 |
+| [Navy Exchange](https://www.mynavyexchange.com/) | INTERN (INFORMATION TECHNOLOGY/INFRASTRUCTURE) | Virginia Beach, VA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=dff213ad778a6a7b) | Dec 03 2026 |
+| [NVIDIA](https://www.nvidia.com/en-us/careers/) | Technical Program Management Intern - Summer 2027 | Santa Clara, CA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=8c8790aa13aea235) | Dec 03 2026 |
+| [Oracle](https://www.google.com/search?q=Oracle) | OCI Undergrad Technical Intern - Return Internship, Summer | Nashville, TN | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=a905420362f73628) | Dec 03 2026 |
+| [Pacific Defense](https://www.google.com/search?q=Pacific+Defense) | Software Engineering Intern- Mukilteo, WA | Mukilteo, WA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=ed4077f9c0976950) | Dec 03 2026 |
+| [Perdue](https://www.perduecareers.com/) | Engineering Intern | Perry, GA | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=c04a36bab421f3b6) | Dec 03 2026 |
+| [The Andersons](http://www.andersonsinc.com/) | Application Development Intern - Information Services (Summer 2027) | Maumee, OH | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=17820d1c5fa19a28) | Dec 03 2026 |
+| [Zebra Technologies](https://www.zebra.com/us/en/about-zebra/careers.html) | 2027 Summer Internship (US) - Electrical Engineer | Holtsville, NY | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=e0f3e0631f637b22) | Dec 03 2026 |
+| [Northrop Grumman](https://www.google.com/search?q=Northrop+Grumman) | 2027 Computer Systems Analyst Intern - Baltimore MD | Linthicum Heights, MD | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=59559ceef0f741a8) | Dec 02 2026 |
 | [](https://github.com/IEEEAtCornell/2026-ECE-Internships) | Junior Shopify Developer / Intern | Remote | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.indeed.com/viewjob?jk=79e3b407ad7ede4d) | Dec 05 2026 |
 | [American Eagle Financial Credit Union](https://www.linkedin.com/company/american-eagle-financial-credit-union) | Intern, IT Systems & Endpoint | East Hartford, CT | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4496141881) | Dec 05 2026 |
 | [Cboe Global Markets](https://www.cboe.com/about/careers/) | Infrastructure Intern | Chicago, IL | [![Apply](https://img.shields.io/badge/Apply-2cb5e2?style=flat)](https://www.linkedin.com/jobs/view/4474119028) | Dec 05 2026 |
